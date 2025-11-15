@@ -1,2 +1,3 @@
 # Tabular-Learnware-Repurposing
-This is the official implementation of the paper "Tabular Learnwares can be Repurposed for Seemingly Irrelevant New Tasks"
+
+This repository will host the official implementation for our paper "Tabular Learnwares can be Repurposed for Seemingly Irrelevant New Tasks".
