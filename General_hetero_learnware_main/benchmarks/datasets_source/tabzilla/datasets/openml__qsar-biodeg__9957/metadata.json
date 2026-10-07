@@ -1,0 +1,10 @@
+{
+    "name": "openml__qsar-biodeg__9957",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 41,
+    "num_instances": 1055,
+    "split_source": "openml"
+}

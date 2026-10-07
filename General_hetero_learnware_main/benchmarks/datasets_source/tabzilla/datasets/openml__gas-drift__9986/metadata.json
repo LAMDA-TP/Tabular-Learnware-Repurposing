@@ -1,0 +1,10 @@
+{
+    "name": "openml__gas-drift__9986",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 6,
+    "num_features": 128,
+    "num_instances": 13910,
+    "split_source": "openml"
+}

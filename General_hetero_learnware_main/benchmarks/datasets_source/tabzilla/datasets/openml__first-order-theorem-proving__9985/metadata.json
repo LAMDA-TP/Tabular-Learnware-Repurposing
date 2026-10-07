@@ -1,0 +1,10 @@
+{
+    "name": "openml__first-order-theorem-proving__9985",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 6,
+    "num_features": 51,
+    "num_instances": 6118,
+    "split_source": "openml"
+}

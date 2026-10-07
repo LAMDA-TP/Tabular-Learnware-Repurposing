@@ -1,0 +1,10 @@
+{
+    "name": "openml__jungle_chess_2pcs_raw_endgame_complete__167119",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 3,
+    "num_features": 6,
+    "num_instances": 44819,
+    "split_source": "openml"
+}

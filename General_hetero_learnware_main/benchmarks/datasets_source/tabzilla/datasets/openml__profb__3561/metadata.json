@@ -1,0 +1,20 @@
+{
+    "name": "openml__profb__3561",
+    "cat_idx": [
+        3,
+        4,
+        7,
+        8
+    ],
+    "cat_dims": [
+        28,
+        28,
+        5,
+        2
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 9,
+    "num_instances": 672,
+    "split_source": "openml"
+}

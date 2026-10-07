@@ -1,0 +1,10 @@
+{
+    "name": "openml__yeast__145793",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 4,
+    "num_features": 8,
+    "num_instances": 1269,
+    "split_source": "openml"
+}

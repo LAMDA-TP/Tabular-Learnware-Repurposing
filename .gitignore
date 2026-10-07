@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Keep caches in the directory for reproduction, but do not accidentally track
+# the large generated artifacts if this folder is initialized as a git repo.
+General_hetero_learnware_main/benchmarks/cache/
+General_hetero_learnware_main/workflow/results/
+General_hetero_learnware_main/paper_experiment/res/

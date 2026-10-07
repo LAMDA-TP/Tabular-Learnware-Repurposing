@@ -1,0 +1,10 @@
+{
+    "name": "openml__higgs__146606",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 28,
+    "num_instances": 98050,
+    "split_source": "openml"
+}

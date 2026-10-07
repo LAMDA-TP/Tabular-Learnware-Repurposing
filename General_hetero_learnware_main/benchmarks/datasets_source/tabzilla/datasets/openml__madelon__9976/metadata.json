@@ -1,0 +1,10 @@
+{
+    "name": "openml__madelon__9976",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 500,
+    "num_instances": 2600,
+    "split_source": "openml"
+}

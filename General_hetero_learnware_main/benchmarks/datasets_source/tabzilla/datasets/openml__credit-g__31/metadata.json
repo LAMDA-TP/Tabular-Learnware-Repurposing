@@ -1,0 +1,38 @@
+{
+    "name": "openml__credit-g__31",
+    "cat_idx": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        11,
+        13,
+        14,
+        16,
+        18,
+        19
+    ],
+    "cat_dims": [
+        4,
+        5,
+        10,
+        5,
+        5,
+        4,
+        3,
+        4,
+        3,
+        3,
+        4,
+        2,
+        2
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 20,
+    "num_instances": 1000,
+    "split_source": "openml"
+}

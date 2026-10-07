@@ -1,0 +1,24 @@
+{
+    "name": "openml__Click_prediction_small__190408",
+    "cat_idx": [
+        2,
+        3,
+        7,
+        8,
+        9,
+        10
+    ],
+    "cat_dims": [
+        19228,
+        6064,
+        19803,
+        25321,
+        22381,
+        30114
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 11,
+    "num_instances": 39948,
+    "split_source": "openml"
+}

@@ -1,0 +1,10 @@
+{
+    "name": "openml__satimage__2074",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 6,
+    "num_features": 36,
+    "num_instances": 6430,
+    "split_source": "openml"
+}

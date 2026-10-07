@@ -1,0 +1,16 @@
+{
+    "name": "openml__visualizing_livestock__3731",
+    "cat_idx": [
+        0,
+        1
+    ],
+    "cat_dims": [
+        5,
+        26
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 2,
+    "num_instances": 130,
+    "split_source": "openml"
+}

@@ -1,0 +1,10 @@
+{
+    "name": "openml__JapaneseVowels__3510",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 9,
+    "num_features": 14,
+    "num_instances": 9961,
+    "split_source": "openml"
+}

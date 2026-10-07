@@ -1,0 +1,10 @@
+{
+    "name": "openml__artificial-characters__14964",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 10,
+    "num_features": 7,
+    "num_instances": 10218,
+    "split_source": "openml"
+}

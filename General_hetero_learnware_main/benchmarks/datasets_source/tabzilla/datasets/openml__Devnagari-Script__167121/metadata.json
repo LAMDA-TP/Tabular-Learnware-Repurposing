@@ -1,0 +1,10 @@
+{
+    "name": "openml__Devnagari-Script__167121",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 46,
+    "num_features": 1024,
+    "num_instances": 92000,
+    "split_source": "openml"
+}

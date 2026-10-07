@@ -1,0 +1,10 @@
+{
+    "name": "openml__hill-valley__145847",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 100,
+    "num_instances": 1212,
+    "split_source": "openml"
+}

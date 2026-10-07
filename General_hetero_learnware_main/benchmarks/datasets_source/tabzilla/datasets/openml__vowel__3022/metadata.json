@@ -1,0 +1,16 @@
+{
+    "name": "openml__vowel__3022",
+    "cat_idx": [
+        0,
+        1
+    ],
+    "cat_dims": [
+        15,
+        2
+    ],
+    "target_type": "classification",
+    "num_classes": 11,
+    "num_features": 12,
+    "num_instances": 990,
+    "split_source": "openml"
+}

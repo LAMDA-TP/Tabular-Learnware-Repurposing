@@ -1,0 +1,10 @@
+{
+    "name": "openml__helena__168329",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 100,
+    "num_features": 27,
+    "num_instances": 65196,
+    "split_source": "openml"
+}

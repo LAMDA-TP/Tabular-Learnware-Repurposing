@@ -1,0 +1,10 @@
+{
+    "name": "openml__transplant__3748",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 3,
+    "num_instances": 131,
+    "split_source": "openml"
+}

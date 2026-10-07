@@ -1,0 +1,10 @@
+{
+    "name": "openml__page-blocks__30",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 5,
+    "num_features": 10,
+    "num_instances": 5473,
+    "split_source": "openml"
+}

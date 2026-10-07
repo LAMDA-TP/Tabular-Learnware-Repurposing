@@ -1,0 +1,18 @@
+{
+    "model_type": "lightgbm",
+    "normalization": "standard",
+    "num_nan_policy": "mean",
+    "cat_nan_policy": "new",
+    "cat_policy": "ordinal",
+    "num_policy": "none",
+    "n_bins": 2,
+    "cat_min_frequency": 0.0,
+    "n_trials": 100,
+    "seed_num": 5,
+    "gpu": "0",
+    "tune": false,
+    "retune": false,
+    "dataset_path": "datasets",
+    "model_path": "results_model",
+    "evaluate_option": "best-val"
+}

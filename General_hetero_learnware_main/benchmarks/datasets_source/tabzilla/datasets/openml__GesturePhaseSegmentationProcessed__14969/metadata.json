@@ -1,0 +1,10 @@
+{
+    "name": "openml__GesturePhaseSegmentationProcessed__14969",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 5,
+    "num_features": 32,
+    "num_instances": 9873,
+    "split_source": "openml"
+}

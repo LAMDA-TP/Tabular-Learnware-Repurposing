@@ -1,0 +1,20 @@
+{
+    "name": "openml__airlines__189354",
+    "cat_idx": [
+        0,
+        2,
+        3,
+        4
+    ],
+    "cat_dims": [
+        18,
+        293,
+        293,
+        7
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 7,
+    "num_instances": 539383,
+    "split_source": "openml"
+}

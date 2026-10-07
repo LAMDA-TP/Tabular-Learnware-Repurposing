@@ -1,0 +1,10 @@
+{
+    "name": "openml__ozone-level-8hr__9978",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 72,
+    "num_instances": 2534,
+    "split_source": "openml"
+}

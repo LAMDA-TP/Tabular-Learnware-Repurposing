@@ -1,0 +1,10 @@
+{
+    "name": "openml__banknote-authentication__10093",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 4,
+    "num_instances": 1372,
+    "split_source": "openml"
+}

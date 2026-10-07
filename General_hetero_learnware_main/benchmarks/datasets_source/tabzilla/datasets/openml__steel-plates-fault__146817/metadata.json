@@ -1,0 +1,10 @@
+{
+    "name": "openml__steel-plates-fault__146817",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 7,
+    "num_features": 27,
+    "num_instances": 1941,
+    "split_source": "openml"
+}

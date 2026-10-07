@@ -1,0 +1,10 @@
+{
+    "name": "openml__wdbc__9946",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 30,
+    "num_instances": 569,
+    "split_source": "openml"
+}

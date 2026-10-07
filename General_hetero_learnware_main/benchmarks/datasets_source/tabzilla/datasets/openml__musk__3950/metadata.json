@@ -1,0 +1,14 @@
+{
+    "name": "openml__musk__3950",
+    "cat_idx": [
+        0
+    ],
+    "cat_dims": [
+        102
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 167,
+    "num_instances": 6598,
+    "split_source": "openml"
+}

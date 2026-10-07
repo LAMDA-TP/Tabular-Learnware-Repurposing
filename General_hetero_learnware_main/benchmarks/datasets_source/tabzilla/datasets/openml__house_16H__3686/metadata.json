@@ -1,0 +1,10 @@
+{
+    "name": "openml__house_16H__3686",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 16,
+    "num_instances": 22784,
+    "split_source": "openml"
+}

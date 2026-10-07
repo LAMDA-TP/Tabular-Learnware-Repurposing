@@ -1,0 +1,20 @@
+{
+    "name": "openml__veteran__4828",
+    "cat_idx": [
+        0,
+        1,
+        2,
+        6
+    ],
+    "cat_dims": [
+        2,
+        4,
+        2,
+        2
+    ],
+    "target_type": "regression",
+    "num_classes": 1,
+    "num_features": 7,
+    "num_instances": 137,
+    "split_source": "openml"
+}

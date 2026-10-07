@@ -1,0 +1,22 @@
+{
+    "name": "openml__scene__3485",
+    "cat_idx": [
+        294,
+        295,
+        296,
+        297,
+        298
+    ],
+    "cat_dims": [
+        2,
+        2,
+        2,
+        2,
+        2
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 299,
+    "num_instances": 2407,
+    "split_source": "openml"
+}

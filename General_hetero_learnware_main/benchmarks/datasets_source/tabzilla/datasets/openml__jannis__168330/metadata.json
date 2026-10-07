@@ -1,0 +1,10 @@
+{
+    "name": "openml__jannis__168330",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 4,
+    "num_features": 54,
+    "num_instances": 83733,
+    "split_source": "openml"
+}

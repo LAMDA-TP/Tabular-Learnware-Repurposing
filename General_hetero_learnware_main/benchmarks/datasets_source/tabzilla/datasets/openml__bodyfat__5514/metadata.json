@@ -1,0 +1,10 @@
+{
+    "name": "openml__bodyfat__5514",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "regression",
+    "num_classes": 1,
+    "num_features": 14,
+    "num_instances": 252,
+    "split_source": "openml"
+}

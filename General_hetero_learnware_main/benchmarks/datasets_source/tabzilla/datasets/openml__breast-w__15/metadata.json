@@ -1,0 +1,10 @@
+{
+    "name": "openml__breast-w__15",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 9,
+    "num_instances": 699,
+    "split_source": "openml"
+}

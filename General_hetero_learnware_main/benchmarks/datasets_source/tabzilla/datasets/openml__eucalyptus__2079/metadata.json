@@ -1,0 +1,22 @@
+{
+    "name": "openml__eucalyptus__2079",
+    "cat_idx": [
+        0,
+        2,
+        3,
+        4,
+        9
+    ],
+    "cat_dims": [
+        16,
+        8,
+        14,
+        12,
+        27
+    ],
+    "target_type": "classification",
+    "num_classes": 5,
+    "num_features": 19,
+    "num_instances": 736,
+    "split_source": "openml"
+}

@@ -1,0 +1,10 @@
+{
+    "name": "openml__diabetes__37",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 8,
+    "num_instances": 768,
+    "split_source": "openml"
+}

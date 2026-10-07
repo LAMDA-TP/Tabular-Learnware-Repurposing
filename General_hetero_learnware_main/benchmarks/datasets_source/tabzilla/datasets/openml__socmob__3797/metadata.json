@@ -1,0 +1,20 @@
+{
+    "name": "openml__socmob__3797",
+    "cat_idx": [
+        0,
+        1,
+        2,
+        3
+    ],
+    "cat_dims": [
+        17,
+        17,
+        2,
+        2
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 5,
+    "num_instances": 1156,
+    "split_source": "openml"
+}

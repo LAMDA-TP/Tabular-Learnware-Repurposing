@@ -1,0 +1,10 @@
+{
+    "name": "openml__Bioresponse__9910",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 1776,
+    "num_instances": 3751,
+    "split_source": "openml"
+}

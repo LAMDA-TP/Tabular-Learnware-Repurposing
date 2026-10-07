@@ -1,0 +1,10 @@
+{
+    "name": "openml__shuttle__146212",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 7,
+    "num_features": 9,
+    "num_instances": 58000,
+    "split_source": "openml"
+}

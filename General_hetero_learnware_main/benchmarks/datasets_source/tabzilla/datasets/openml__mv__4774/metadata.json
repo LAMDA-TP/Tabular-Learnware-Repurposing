@@ -1,0 +1,18 @@
+{
+    "name": "openml__mv__4774",
+    "cat_idx": [
+        2,
+        6,
+        7
+    ],
+    "cat_dims": [
+        3,
+        2,
+        2
+    ],
+    "target_type": "regression",
+    "num_classes": 1,
+    "num_features": 10,
+    "num_instances": 40768,
+    "split_source": "openml"
+}

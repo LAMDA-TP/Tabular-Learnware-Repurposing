@@ -1,0 +1,10 @@
+{
+    "name": "openml__vehicle__53",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 4,
+    "num_features": 18,
+    "num_instances": 846,
+    "split_source": "openml"
+}

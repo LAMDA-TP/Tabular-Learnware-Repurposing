@@ -1,0 +1,14 @@
+{
+    "name": "openml__ilpd__9971",
+    "cat_idx": [
+        1
+    ],
+    "cat_dims": [
+        2
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 10,
+    "num_instances": 583,
+    "split_source": "openml"
+}

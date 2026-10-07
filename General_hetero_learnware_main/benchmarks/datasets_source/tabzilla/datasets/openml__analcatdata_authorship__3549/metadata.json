@@ -1,0 +1,10 @@
+{
+    "name": "openml__analcatdata_authorship__3549",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 4,
+    "num_features": 70,
+    "num_instances": 841,
+    "split_source": "openml"
+}

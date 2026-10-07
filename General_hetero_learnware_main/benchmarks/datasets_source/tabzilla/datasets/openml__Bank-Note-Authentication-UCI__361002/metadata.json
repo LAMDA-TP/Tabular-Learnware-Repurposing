@@ -1,0 +1,10 @@
+{
+    "name": "openml__Bank-Note-Authentication-UCI__361002",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "regression",
+    "num_classes": 1,
+    "num_features": 4,
+    "num_instances": 1372,
+    "split_source": "openml"
+}

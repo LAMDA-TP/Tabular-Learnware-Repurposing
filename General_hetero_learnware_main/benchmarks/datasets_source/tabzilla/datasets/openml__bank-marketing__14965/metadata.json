@@ -1,0 +1,30 @@
+{
+    "name": "openml__bank-marketing__14965",
+    "cat_idx": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        10,
+        15
+    ],
+    "cat_dims": [
+        12,
+        3,
+        4,
+        2,
+        2,
+        2,
+        3,
+        12,
+        4
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 16,
+    "num_instances": 45211,
+    "split_source": "openml"
+}

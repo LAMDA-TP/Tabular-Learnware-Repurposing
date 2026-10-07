@@ -1,0 +1,22 @@
+{
+    "name": "openml__acute-inflammations__10089",
+    "cat_idx": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "cat_dims": [
+        2,
+        2,
+        2,
+        2,
+        2
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 6,
+    "num_instances": 120,
+    "split_source": "openml"
+}

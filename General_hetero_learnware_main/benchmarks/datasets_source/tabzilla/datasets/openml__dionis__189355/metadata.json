@@ -1,0 +1,10 @@
+{
+    "name": "openml__dionis__189355",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 355,
+    "num_features": 60,
+    "num_instances": 416188,
+    "split_source": "openml"
+}

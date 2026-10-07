@@ -1,0 +1,10 @@
+{
+    "name": "openml__ionosphere__145984",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 34,
+    "num_instances": 351,
+    "split_source": "openml"
+}

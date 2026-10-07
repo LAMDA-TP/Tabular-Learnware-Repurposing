@@ -1,0 +1,10 @@
+{
+    "name": "openml__blood-transfusion-service-center__10101",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 4,
+    "num_instances": 748,
+    "split_source": "openml"
+}

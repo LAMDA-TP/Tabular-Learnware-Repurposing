@@ -1,0 +1,24 @@
+{
+    "name": "openml__monks-problems-2__146065",
+    "cat_idx": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "cat_dims": [
+        3,
+        3,
+        2,
+        3,
+        4,
+        2
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 6,
+    "num_instances": 601,
+    "split_source": "openml"
+}

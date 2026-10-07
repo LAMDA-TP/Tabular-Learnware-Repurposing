@@ -1,0 +1,10 @@
+{
+    "name": "openml__MiniBooNE__168335",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 50,
+    "num_instances": 130064,
+    "split_source": "openml"
+}

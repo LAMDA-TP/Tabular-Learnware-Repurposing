@@ -1,0 +1,10 @@
+{
+    "name": "openml__EgyptianSkulls__5040",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "regression",
+    "num_classes": 1,
+    "num_features": 4,
+    "num_instances": 150,
+    "split_source": "openml"
+}

@@ -1,0 +1,10 @@
+{
+    "name": "openml__glass__40",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 6,
+    "num_features": 9,
+    "num_instances": 214,
+    "split_source": "openml"
+}

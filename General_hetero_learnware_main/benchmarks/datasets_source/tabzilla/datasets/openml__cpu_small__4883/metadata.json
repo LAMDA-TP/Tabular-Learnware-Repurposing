@@ -1,0 +1,10 @@
+{
+    "name": "openml__cpu_small__4883",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "regression",
+    "num_classes": 1,
+    "num_features": 12,
+    "num_instances": 8192,
+    "split_source": "openml"
+}

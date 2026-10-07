@@ -1,0 +1,10 @@
+{
+    "name": "openml__fabert__168910",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 7,
+    "num_features": 800,
+    "num_instances": 8237,
+    "split_source": "openml"
+}

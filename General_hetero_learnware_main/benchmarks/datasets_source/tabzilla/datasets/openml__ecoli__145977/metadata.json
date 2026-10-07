@@ -1,0 +1,10 @@
+{
+    "name": "openml__ecoli__145977",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 8,
+    "num_features": 7,
+    "num_instances": 336,
+    "split_source": "openml"
+}

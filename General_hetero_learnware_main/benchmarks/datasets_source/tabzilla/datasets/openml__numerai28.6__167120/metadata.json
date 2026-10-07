@@ -1,0 +1,10 @@
+{
+    "name": "openml__numerai28.6__167120",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 21,
+    "num_instances": 96320,
+    "split_source": "openml"
+}

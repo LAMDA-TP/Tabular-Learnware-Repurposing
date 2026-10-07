@@ -1,0 +1,10 @@
+{
+    "name": "openml__isolet__3481",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 26,
+    "num_features": 617,
+    "num_instances": 7797,
+    "split_source": "openml"
+}

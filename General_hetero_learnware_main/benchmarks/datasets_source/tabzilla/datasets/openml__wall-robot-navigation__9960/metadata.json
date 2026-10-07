@@ -1,0 +1,10 @@
+{
+    "name": "openml__wall-robot-navigation__9960",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 4,
+    "num_features": 24,
+    "num_instances": 5456,
+    "split_source": "openml"
+}

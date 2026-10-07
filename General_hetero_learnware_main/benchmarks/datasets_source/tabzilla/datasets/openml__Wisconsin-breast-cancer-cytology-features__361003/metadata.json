@@ -1,0 +1,10 @@
+{
+    "name": "openml__Wisconsin-breast-cancer-cytology-features__361003",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "regression",
+    "num_classes": 1,
+    "num_features": 10,
+    "num_instances": 699,
+    "split_source": "openml"
+}

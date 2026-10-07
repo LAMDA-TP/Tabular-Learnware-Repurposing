@@ -1,0 +1,10 @@
+{
+    "name": "openml__one-hundred-plants-texture__9956",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 100,
+    "num_features": 64,
+    "num_instances": 1599,
+    "split_source": "openml"
+}

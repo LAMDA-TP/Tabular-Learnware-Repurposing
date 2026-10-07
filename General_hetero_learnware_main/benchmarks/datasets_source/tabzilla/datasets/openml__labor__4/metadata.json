@@ -1,0 +1,28 @@
+{
+    "name": "openml__labor__4",
+    "cat_idx": [
+        4,
+        6,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15
+    ],
+    "cat_dims": [
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 16,
+    "num_instances": 57,
+    "split_source": "openml"
+}

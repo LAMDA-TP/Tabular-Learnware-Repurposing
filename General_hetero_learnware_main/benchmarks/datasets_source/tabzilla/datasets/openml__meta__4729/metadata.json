@@ -1,0 +1,16 @@
+{
+    "name": "openml__meta__4729",
+    "cat_idx": [
+        0,
+        20
+    ],
+    "cat_dims": [
+        22,
+        24
+    ],
+    "target_type": "regression",
+    "num_classes": 1,
+    "num_features": 21,
+    "num_instances": 528,
+    "split_source": "openml"
+}

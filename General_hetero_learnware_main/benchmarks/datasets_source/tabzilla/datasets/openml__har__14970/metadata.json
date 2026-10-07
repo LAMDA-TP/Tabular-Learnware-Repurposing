@@ -1,0 +1,10 @@
+{
+    "name": "openml__har__14970",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 6,
+    "num_features": 561,
+    "num_instances": 10299,
+    "split_source": "openml"
+}

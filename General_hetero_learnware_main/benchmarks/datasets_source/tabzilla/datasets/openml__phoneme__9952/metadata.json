@@ -1,0 +1,10 @@
+{
+    "name": "openml__phoneme__9952",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 5,
+    "num_instances": 5404,
+    "split_source": "openml"
+}

@@ -1,0 +1,10 @@
+{
+    "name": "openml__mnist_784__3573",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 10,
+    "num_features": 784,
+    "num_instances": 70000,
+    "split_source": "openml"
+}

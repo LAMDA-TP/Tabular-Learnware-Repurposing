@@ -1,0 +1,10 @@
+{
+    "name": "openml__ada_agnostic__3896",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 48,
+    "num_instances": 4562,
+    "split_source": "openml"
+}

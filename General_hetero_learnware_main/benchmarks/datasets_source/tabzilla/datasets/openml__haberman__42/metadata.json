@@ -1,0 +1,14 @@
+{
+    "name": "openml__haberman__42",
+    "cat_idx": [
+        1
+    ],
+    "cat_dims": [
+        12
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 3,
+    "num_instances": 306,
+    "split_source": "openml"
+}

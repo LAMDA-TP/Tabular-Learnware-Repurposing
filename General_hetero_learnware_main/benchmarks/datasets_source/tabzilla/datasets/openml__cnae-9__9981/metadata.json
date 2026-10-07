@@ -1,0 +1,10 @@
+{
+    "name": "openml__cnae-9__9981",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 9,
+    "num_features": 856,
+    "num_instances": 1080,
+    "split_source": "openml"
+}

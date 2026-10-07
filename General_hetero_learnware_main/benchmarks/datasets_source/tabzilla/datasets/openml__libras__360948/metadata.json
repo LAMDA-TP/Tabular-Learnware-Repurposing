@@ -1,0 +1,40 @@
+{
+    "name": "openml__libras__360948",
+    "cat_idx": [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+    ],
+    "cat_dims": [
+        9,
+        10,
+        10,
+        11,
+        11,
+        10,
+        10,
+        11,
+        11,
+        9,
+        12,
+        11,
+        12,
+        10
+    ],
+    "target_type": "classification",
+    "num_classes": 10,
+    "num_features": 104,
+    "num_instances": 360,
+    "split_source": "openml"
+}

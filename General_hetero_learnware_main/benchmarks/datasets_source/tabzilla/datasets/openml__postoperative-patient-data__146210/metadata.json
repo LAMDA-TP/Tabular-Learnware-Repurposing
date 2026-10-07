@@ -1,0 +1,28 @@
+{
+    "name": "openml__postoperative-patient-data__146210",
+    "cat_idx": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+    ],
+    "cat_dims": [
+        3,
+        3,
+        2,
+        3,
+        2,
+        3,
+        3,
+        5
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 8,
+    "num_instances": 88,
+    "split_source": "openml"
+}

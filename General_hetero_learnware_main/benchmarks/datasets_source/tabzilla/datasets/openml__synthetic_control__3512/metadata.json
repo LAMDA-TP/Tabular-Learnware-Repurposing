@@ -1,0 +1,10 @@
+{
+    "name": "openml__synthetic_control__3512",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 6,
+    "num_features": 60,
+    "num_instances": 600,
+    "split_source": "openml"
+}

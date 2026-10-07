@@ -1,0 +1,10 @@
+{
+    "name": "openml__LED-display-domain-7digit__125921",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 10,
+    "num_features": 7,
+    "num_instances": 500,
+    "split_source": "openml"
+}

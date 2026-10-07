@@ -1,0 +1,10 @@
+{
+    "name": "openml__skin-segmentation__9965",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 3,
+    "num_instances": 245057,
+    "split_source": "openml"
+}

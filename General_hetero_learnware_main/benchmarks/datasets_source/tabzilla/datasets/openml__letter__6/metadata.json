@@ -1,0 +1,10 @@
+{
+    "name": "openml__letter__6",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 26,
+    "num_features": 16,
+    "num_instances": 20000,
+    "split_source": "openml"
+}

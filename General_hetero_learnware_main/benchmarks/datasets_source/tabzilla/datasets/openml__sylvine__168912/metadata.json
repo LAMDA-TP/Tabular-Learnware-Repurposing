@@ -1,0 +1,10 @@
+{
+    "name": "openml__sylvine__168912",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 20,
+    "num_instances": 5124,
+    "split_source": "openml"
+}

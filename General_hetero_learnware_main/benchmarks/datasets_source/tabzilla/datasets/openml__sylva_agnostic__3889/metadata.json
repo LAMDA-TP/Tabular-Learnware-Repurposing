@@ -1,0 +1,10 @@
+{
+    "name": "openml__sylva_agnostic__3889",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 216,
+    "num_instances": 14395,
+    "split_source": "openml"
+}

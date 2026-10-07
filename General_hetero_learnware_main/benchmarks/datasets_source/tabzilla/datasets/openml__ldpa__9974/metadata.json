@@ -1,0 +1,16 @@
+{
+    "name": "openml__ldpa__9974",
+    "cat_idx": [
+        0,
+        1
+    ],
+    "cat_dims": [
+        5,
+        4
+    ],
+    "target_type": "classification",
+    "num_classes": 11,
+    "num_features": 7,
+    "num_instances": 164860,
+    "split_source": "openml"
+}

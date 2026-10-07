@@ -1,0 +1,10 @@
+{
+    "name": "openml__texture__125922",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 11,
+    "num_features": 40,
+    "num_instances": 5500,
+    "split_source": "openml"
+}

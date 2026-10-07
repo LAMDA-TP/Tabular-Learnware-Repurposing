@@ -1,0 +1,14 @@
+{
+    "name": "openml__fl2000__3566",
+    "cat_idx": [
+        0
+    ],
+    "cat_dims": [
+        2
+    ],
+    "target_type": "classification",
+    "num_classes": 5,
+    "num_features": 15,
+    "num_instances": 67,
+    "split_source": "openml"
+}

@@ -1,0 +1,20 @@
+{
+    "name": "openml__churn__167141",
+    "cat_idx": [
+        2,
+        4,
+        5,
+        19
+    ],
+    "cat_dims": [
+        3,
+        2,
+        2,
+        10
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 20,
+    "num_instances": 5000,
+    "split_source": "openml"
+}

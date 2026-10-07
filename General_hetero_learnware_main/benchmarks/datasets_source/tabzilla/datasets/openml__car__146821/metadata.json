@@ -1,0 +1,24 @@
+{
+    "name": "openml__car__146821",
+    "cat_idx": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "cat_dims": [
+        4,
+        4,
+        4,
+        3,
+        3,
+        3
+    ],
+    "target_type": "classification",
+    "num_classes": 4,
+    "num_features": 6,
+    "num_instances": 1728,
+    "split_source": "openml"
+}

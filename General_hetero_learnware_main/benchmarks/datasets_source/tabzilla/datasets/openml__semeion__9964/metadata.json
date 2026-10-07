@@ -1,0 +1,10 @@
+{
+    "name": "openml__semeion__9964",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 10,
+    "num_features": 256,
+    "num_instances": 1593,
+    "split_source": "openml"
+}

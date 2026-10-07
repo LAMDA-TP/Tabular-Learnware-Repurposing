@@ -1,0 +1,16 @@
+{
+    "name": "openml__tae__47",
+    "cat_idx": [
+        0,
+        3
+    ],
+    "cat_dims": [
+        2,
+        2
+    ],
+    "target_type": "classification",
+    "num_classes": 3,
+    "num_features": 5,
+    "num_instances": 151,
+    "split_source": "openml"
+}

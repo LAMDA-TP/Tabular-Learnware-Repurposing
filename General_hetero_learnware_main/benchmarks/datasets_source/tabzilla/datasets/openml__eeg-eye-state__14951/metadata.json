@@ -1,0 +1,10 @@
+{
+    "name": "openml__eeg-eye-state__14951",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 14,
+    "num_instances": 14980,
+    "split_source": "openml"
+}

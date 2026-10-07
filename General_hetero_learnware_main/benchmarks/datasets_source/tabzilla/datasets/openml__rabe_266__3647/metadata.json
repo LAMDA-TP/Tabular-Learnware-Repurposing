@@ -1,0 +1,10 @@
+{
+    "name": "openml__rabe_266__3647",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 2,
+    "num_instances": 120,
+    "split_source": "openml"
+}

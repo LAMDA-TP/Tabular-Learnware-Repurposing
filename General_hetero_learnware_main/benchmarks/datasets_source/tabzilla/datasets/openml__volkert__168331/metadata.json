@@ -1,0 +1,10 @@
+{
+    "name": "openml__volkert__168331",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 10,
+    "num_features": 180,
+    "num_instances": 58310,
+    "split_source": "openml"
+}

@@ -1,0 +1,14 @@
+{
+    "name": "openml__electricity__219",
+    "cat_idx": [
+        1
+    ],
+    "cat_dims": [
+        7
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 8,
+    "num_instances": 45312,
+    "split_source": "openml"
+}

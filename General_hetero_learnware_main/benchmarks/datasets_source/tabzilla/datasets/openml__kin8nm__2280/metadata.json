@@ -1,0 +1,10 @@
+{
+    "name": "openml__kin8nm__2280",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "regression",
+    "num_classes": 1,
+    "num_features": 8,
+    "num_instances": 8192,
+    "split_source": "openml"
+}

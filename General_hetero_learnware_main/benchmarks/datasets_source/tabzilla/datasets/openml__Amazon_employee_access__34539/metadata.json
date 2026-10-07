@@ -1,0 +1,30 @@
+{
+    "name": "openml__Amazon_employee_access__34539",
+    "cat_idx": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+    ],
+    "cat_dims": [
+        7518,
+        4243,
+        128,
+        177,
+        449,
+        343,
+        2358,
+        67,
+        343
+    ],
+    "target_type": "binary",
+    "num_classes": 1,
+    "num_features": 9,
+    "num_instances": 32769,
+    "split_source": "openml"
+}

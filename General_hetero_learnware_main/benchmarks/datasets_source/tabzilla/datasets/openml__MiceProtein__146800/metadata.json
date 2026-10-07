@@ -1,0 +1,10 @@
+{
+    "name": "openml__MiceProtein__146800",
+    "cat_idx": [],
+    "cat_dims": [],
+    "target_type": "classification",
+    "num_classes": 8,
+    "num_features": 77,
+    "num_instances": 1080,
+    "split_source": "openml"
+}

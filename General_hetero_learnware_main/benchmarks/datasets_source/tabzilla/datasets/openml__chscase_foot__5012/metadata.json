@@ -1,0 +1,16 @@
+{
+    "name": "openml__chscase_foot__5012",
+    "cat_idx": [
+        0,
+        1
+    ],
+    "cat_dims": [
+        297,
+        3
+    ],
+    "target_type": "regression",
+    "num_classes": 1,
+    "num_features": 5,
+    "num_instances": 526,
+    "split_source": "openml"
+}
